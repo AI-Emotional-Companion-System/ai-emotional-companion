@@ -1,0 +1,2 @@
+# ai-emotional-companion
+ai
